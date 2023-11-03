@@ -1,6 +1,6 @@
-myFilter8 = [-1 -1 -1; -1 9 -1; -1 -1 -1];
+myFilter8 = [-1 -1 -1; -1 8 -1; -1 -1 -1];
 
-myOrigImage = rgb2gray(imread("E:assets\flower.png"));
+myOrigImage = rgb2gray(imread("E:\Matlab\assets\flower.png"));
 
 figure; imshow(myOrigImage);
 
